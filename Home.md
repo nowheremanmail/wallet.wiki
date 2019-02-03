@@ -1,2 +1,2 @@
-* Conditions
+* [Conditions](wiki/Conditions)
 * Privacy Policy

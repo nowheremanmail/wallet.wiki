@@ -1,33 +1,12 @@
-# Conditions of Wallet and Wallet Free
+# Conditions of use
 
-Wallet was originally designed to store sensitive data. Wallet uses 256-bit AES encryption in order to protect your data. Your data will be encrypted thanks to a password provided by you, and it is your responsibility not to reveal it to anyone.  It is highly recommended to use a long password that is difficult to guess.   
+Wallet Full stores sensitive information on your device. Card names, field values and card photos are encrypted with AES-256-GCM, using a key derived from your master password with 600,000 PBKDF2-SHA256 iterations and a salt unique to your wallet. Choose a long master password that is hard to guess, and do not reveal it to anyone.
+Your master password is not stored anywhere and cannot be recovered. If you forget it, nobody can read the contents of your wallet — including the developer.
+Encryption is not a substitute for control of your device. If it is lost or stolen, erase it remotely with Find My.
+Wallet Full is not intended to be the only copy of anything important, and the developer is not liable for lost data. Keep your own backups.
+The full version can save an encrypted copy of your wallet to a folder named "wallet" in your own Microsoft OneDrive account. This is optional, the copy is encrypted with your master password before it leaves the device, and Microsoft's terms apply to files stored in your account.
+Group names, card type names and field labels are stored unencrypted inside the wallet file. Field values and photos are not.
+The developer is not liable for the data you choose to store in Wallet Full.
+For any question, contact the developer at info@nowhereman.eu
 
-The information encrypted with AES could be decrypted by brute force. In case  the phone is lost or stolen , even though your information is protected by a password, it is recommended to delete the information remotely. 
-
-Wallet hasn’t been designed to be a main data storage or a backup, and the Wallet developer is not accountable for any data loss. Thus, it is recommended that you make backups. 
-
-Therefore, Wallet needs you to have a Windows Live account with a folder called “wallet”. Wallet will save an encrypted copy of all your information in this folder with the same password.
-
-The Wallet developer is not liable for any of the data stored in Wallet.
-
-In case of any doubt or question, contact the developer at no.where.man@outlook.com 
-
-Barcelona, Feb-2019
-
-
-# Condiciones de utilización para Wallet y Wallet Free
-Wallet está originalmente diseñado para almacenar datos sensibles. Wallet utiliza encriptación AES-256-bit para proteger sus datos. Dichos datos están encriptados mediante un password que usted debe proveer, y que es responsabilidad suya que sólo la conozca usted.
-
-La encriptación AES es bastante segura pero lo que se le recomienda utilizar passwords largos y difíciles de deducir.
-
-La información encriptada mediante AES puede ser desencriptada mediante fuerza bruta, por lo que, en caso de perdida o robo de su móvil, y aunque esté protegida por un password, se recomienda borrar la información de forma remota.
-
-Wallet no está diseñado como contenedor principal de sus datos, ni copia de seguridad, y el desarrollador de Wallet no se responsabilidad de ningún dato que pueda perder. Se recomienda que realice copias de seguridad.
-
-Por ese motivo, Wallet necesita que usted tenga una cuenta en Windows Live, con una carpeta llamada \"wallet\".  Wallet almacenará en dicha carpeta una copia encriptada de toda su información, con el mismo password.
-
-El desarrollador de Wallet no se responsabiliza de ninguno de los datos que usted almacena en Wallet. 
-
-Para cualquier duda o consulta contacte con el desarrollador en no.where.man@outlook.com
-
-Barcelona en Febrero de 2019
+Barcelona, July 2026

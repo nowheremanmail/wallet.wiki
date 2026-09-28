@@ -26,7 +26,7 @@ It only offers letters that actually have cards under them.
 
 ## Search
 
-Search matches:
+Pull down at the top of the **Cards** list to show the search field. It matches:
 
 - card names
 - group names

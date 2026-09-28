@@ -2,6 +2,8 @@
 
 **[Home](Home)**
 
+**[Download](Download)**
+
 **Using it**
 - [Getting started](Getting-Started)
 - [Cards and fields](Cards-and-Fields)

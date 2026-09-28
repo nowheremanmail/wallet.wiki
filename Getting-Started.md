@@ -36,7 +36,6 @@ before discarding them.
 ## Where things are
 
 - **Home** — favourites and recently used
-- **Cards** — everything, by group or by card type
-- **Search** — by name, group or field label
+- **Cards** — everything, by group or by card type, with the search field at the top
 - **Templates** *(full version)* — your own card types
 - **Settings** — locking, images, password change, backup, About

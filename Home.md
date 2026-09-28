@@ -8,12 +8,14 @@ There is no account to create and no server to sign in to. Your information stay
 your device unless you choose to back it up, and then it goes encrypted to your own
 Microsoft OneDrive.
 
-Two apps share one format:
+It runs on:
 
-- **Wallet Full** for iPhone and iPad
-- **Wallet** for Windows
+- **iPhone and iPad** — Wallet Full
+- **Android** — Wallet Full and Wallet Lite
+- **Windows** — Wallet full and Wallet lite
 
-Both read and write the same encrypted file, so a backup made on one opens on the other.
+All of them (on Android, from version 3.0) read and write the same encrypted file, so a
+backup made on one opens on the others. **[Download](Download)** has the store link for each.
 
 ## Start here
 
@@ -40,6 +42,9 @@ The full version adds:
 
 - your own custom card types
 - backup and restore through OneDrive
+
+On iPhone and iPad the full version is an in-app purchase; on Android and Windows it is
+the Full app. See [Download](Download).
 
 ## Support
 
